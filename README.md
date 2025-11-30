@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## こんにちは、是の者たち 👋
+私は初心者
+クラックしないでね🌍
 <!--
 **Soiti/Soiti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
